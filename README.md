@@ -39,7 +39,7 @@ Resolver problemas é o meu objetivo e dados é apenas mais uma ferramenta de fa
 
 **Linguagens & Manipulação de Dados:**  
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![SQL](https://img.shields.io/badge/SQL-Avançado-CC292B?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
+[![SQL](https://img.shields.io/badge/SQL-Intermediário-CC292B?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
 [![Pandas](https://img.shields.io/badge/Pandas-ETL-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![Parquet](https://img.shields.io/badge/Apache%20Parquet-Otimização-56B4E9)](https://parquet.apache.org/)
 
